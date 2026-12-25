@@ -20,7 +20,7 @@ int main(){
         printf("Enter metal price: ");
         scanf("%d", &price[i]);
     }
-    printf("\nMetal prices are:\n");
+    printf("\nMetal prices are: --\n");
     for (int i = 0; i < n; i++) {
         printf("%d\n", price[i]);
     }
